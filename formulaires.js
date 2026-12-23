@@ -10,7 +10,7 @@
  * 5. Google Ads : un clic sur un lien téléphone (tel:) ou WhatsApp (wa.me) est compté comme conversion
  *    "Clic téléphone (site)" / "Clic WhatsApp (site)" (objectif Contact). Les formulaires sont comptés
  *    par la page /merci, déjà en place dans la balise Google.
- * 6. Statistiques anonymes pour le tableau de bord FLCR (flcr-pilotage-seo.lovable.app) : pages vues et clics
+ * 6. Statistiques anonymes pour le tableau de bord FLCR (flcr-pilotage-seo.sellercontrol.workers.dev) : pages vues et clics
  *    Appeler / WhatsApp / e-mail / formulaire envoyé (/merci), avec la source de la visite (annonce, fiche Google,
  *    recherche, direct), temps passé, profondeur de lecture et temps de chargement par page, numéro ou e-mail copié,
  *    formulaire commencé, boutons cliqués, questions de la FAQ ouvertes, simulateur de loyer utilisé. Aucun cookie, aucune donnée saisie : la source
@@ -206,7 +206,7 @@
   }, true);
 
   /* ---------- Statistiques anonymes (tableau de bord FLCR) ---------- */
-  var STATS_URL = "https://flcr-pilotage-seo.lovable.app/api/public/site-event";
+  var STATS_URL = "https://flcr-pilotage-seo.sellercontrol.workers.dev/api/public/site-event";
   var statsOn = /(^|\.)flcr-patrimoine\.fr$/i.test(location.hostname) && !/[?&](dm_device|preview|nee)=/i.test(location.search);
   var visite = null;
   /* Exclure ses propres visites : ouvrir une fois le site avec ?flcr_interne=1 sur chaque appareil (?flcr_interne=0 pour annuler). */
